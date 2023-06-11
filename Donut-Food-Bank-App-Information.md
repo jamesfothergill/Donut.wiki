@@ -1,5 +1,3 @@
-Welcome to the Donut wiki!
-
 Click the Images to view YouTube videos
 
 Map Information
